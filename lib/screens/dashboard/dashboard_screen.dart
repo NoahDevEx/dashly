@@ -17,9 +17,10 @@ class Dashboard extends StatefulWidget {
 
 class _DashboardState extends State<Dashboard> {
   @override
+  @override
   void initState() {
     super.initState();
-    Future.microtask(() {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
       context.read<UserProvider>().loadUsers();
     });
   }
@@ -33,7 +34,7 @@ class _DashboardState extends State<Dashboard> {
         child: Stack(
           children: [
             Padding(
-              padding: const EdgeInsets.only(top: 5.0, left: 10.0),
+              padding: const EdgeInsets.only(top: 5.0, left: 7.0),
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.start,
                 children: [
@@ -41,7 +42,7 @@ class _DashboardState extends State<Dashboard> {
                     mainAxisAlignment: MainAxisAlignment.start,
                     children: [
                       Text(
-                        "Welcome, Chioma",
+                        "Welcome,",
                         style: secondaryFont(context).copyWith(
                           fontWeight: FontWeight.bold,
                           color: ringTwoColor,
@@ -49,7 +50,7 @@ class _DashboardState extends State<Dashboard> {
                         ),
                       ),
                       Padding(
-                        padding: const EdgeInsets.only(left: 4.0),
+                        padding: const EdgeInsets.only(left: 7.0),
                         child: Text(
                           result,
                           style: secondaryFont(context).copyWith(

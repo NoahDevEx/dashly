@@ -27,11 +27,14 @@ class FullDetail extends StatelessWidget {
             SizedBox(
               height: screenSize.getScreenHeight(context) * 0.33,
               width: double.infinity,
-              child: Image.network(
-                user.image,
-                fit: BoxFit.cover,
-                errorBuilder: (_, __, ___) => Container(color: Colors.grey),
-              ),
+              child: user.image.startsWith('assets/')
+                  ? Image.asset(user.image, fit: BoxFit.cover)
+                  : Image.network(
+                      user.image,
+                      fit: BoxFit.cover,
+                      errorBuilder: (_, __, ___) =>
+                          Container(color: Colors.grey),
+                    ),
             ),
 
             // Back button

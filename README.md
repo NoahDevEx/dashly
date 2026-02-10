@@ -18,6 +18,7 @@ This project is structured to scale easily as more features (authentication logi
 
 ### Not Yet Implemented
 - Sign-up functionality
+
 - User dashboard logic
 
 
@@ -29,7 +30,7 @@ This project is structured to scale easily as more features (authentication logi
 - Android emulator or physical device
 
 ### Clone the repository:
-- git clone https://github.com/your-username/dashly.git
+- git clone https://github.com/NoahDevEx/dashly.git
 ### Navigate into the project directory:
 - cd dashly
 ### Install dependencies:

@@ -1,16 +1,41 @@
-# dashly
+# Dashly
 
-A new Flutter project.
+Dashly is a Flutter-based mobile application focused on providing a clean and modern authentication interface.  
+At the current stage, the app implements a login screen UI with real-time password validation and theme support.  
+The sign-up option is present in the interface but is not yet functional.
 
-## Getting Started
+This project is structured to scale easily as more features (authentication logic, backend integration, dashboards) are added.
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
+## App Overview
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Current Features
+- Login screen UI
+- Email and password input fields
+- Real-time password validation rules
+- Light and dark theme support
+- Responsive layout using screen utilities
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Not Yet Implemented
+- Sign-up functionality
+- User dashboard logic
+
+
+## Setup Instructions
+
+### Prerequisites
+- Flutter SDK installed
+- Android Studio or VS Code
+- Android emulator or physical device
+
+### Clone the repository:
+- git clone https://github.com/your-username/dashly.git
+### Navigate into the project directory:
+- cd dashly
+### Install dependencies:
+- flutter pub get
+### Run the app:
+- flutter run
+
+### Check Flutter setup:
+flutter doctor
